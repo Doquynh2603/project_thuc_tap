@@ -1,0 +1,26 @@
+/* Custom slick arrow */
+.slick-arrow {
+  z-index: 10;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.slick-prev,
+.slick-next {
+  width: 32px;
+  height: 32px;
+}
+
+.slick-prev:before,
+.slick-next:before {
+  color: #222 !important; /* Đổi màu sang đen */
+  font-size: 32px;
+  opacity: 0.8;
+}
+
+.slick-prev {
+  left: 10px !important;
+}
+.slick-next {
+  right: 10px !important;
+}
